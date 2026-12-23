@@ -1,0 +1,1358 @@
+/* COLORES PRINCIPALES */
+ 
+:root {
+    --fondo: #BB3D46;
+    --crema: #FFF6EA;
+    --rojo: #951914;
+    --rosa: #D65B83;
+}
+ 
+/* CONFIGURACIÓN GENERAL */
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+ 
+body {
+    background-color: var(--fondo);
+    font-family: Georgia, 'Times New Roman', serif;
+    padding: 30px 8px 35px;
+}
+ 
+/* ENCABEZADO */
+
+.encabezado {
+    background: linear-gradient(
+        to bottom,
+        var(--rojo) 0px,
+        var(--rojo) 42px,
+        var(--crema) 42px,
+        var(--crema) 100%
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12%;
+    height: 110px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+ 
+/* LOGO PAULA GONZALEZ */
+ 
+.logo {
+    background-color: var(--rojo);
+    color: var(--crema);
+    text-decoration: none;
+    text-align: center;
+ 
+    width: 110px;
+    height: 115px;
+ 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+ 
+    border-radius: 0 0 60px 60px;
+ 
+    font-size: 23px;
+    line-height: 1.2;
+ 
+    flex-shrink: 0;
+   align-self: flex-start;
+   margin-top: 18px;
+}
+ 
+/* MENÚ DE NAVEGACIÓN */
+ 
+.menu {
+    display: flex;
+    align-items: center;
+    gap: clamp(20px, 5vw, 75px);
+    margin-top: 25px;
+}
+ 
+.menu a {
+    color: #D65B83;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover,
+.menu a.activo {
+    color: #951914;
+}
+ 
+/* SECCIÓN INICIO */
+ 
+.inicio {
+    background-color: var(--crema);
+    min-height: calc(100svh - 140px);
+ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ 
+    gap: 10%;
+    padding: 20px 10% 35px;
+}
+ 
+/* TEXTOS DEL INICIO */
+ 
+.contenido-inicio {
+    width: 45%;
+    text-align: center;
+}
+ 
+.contenido-inicio h1 {
+    font-size: clamp(32px, 4vw, 60px);
+    font-weight: normal;
+    line-height: 1.05;
+    margin-bottom: 45px;
+    color: #111111;
+}
+ 
+.contenido-inicio p {
+    font-size: clamp(18px, 2vw, 25px);
+    line-height: 1.2;
+    max-width: 350px;
+    margin: 0 auto 60px;
+}
+ 
+/* BOTÓN EMPEZEMOS A EXPLORAR */
+ 
+.boton {
+    display: inline-block;
+    background-color: var(--rojo);
+    color: var(--crema);
+    text-decoration: none;
+ 
+    padding: 5px 12px;
+    border-radius: 10px;
+ 
+    font-size: clamp(19px, 2.5vw, 29px);
+ 
+    transition: transform 0.3s ease,
+                background-color 0.3s ease;
+}
+ 
+.boton:hover {
+    transform: scale(1.05);
+    background-color: var(--fondo);
+}
+ 
+/* IMAGEN PRINCIPAL */
+ 
+.imagen-inicio {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+}
+ 
+/* AGRANDAR SOLAMENTE LA MUÑECA */
+
+.imagen-inicio img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    display: block;
+
+    transform: scale(1.8);
+    transform-origin: center center;
+}
+ 
+/* PRÓXIMAS SECCIONES */
+ 
+.seccion {
+    background-color: var(--crema);
+    min-height: 100vh;
+    margin-top: 35px;
+    padding: 80px 10%;
+    text-align: center;
+}
+ 
+.seccion h2 {
+    color: var(--rojo);
+    font-size: 40px;
+}
+ 
+/* RESPONSIVE PARA TABLETS */
+ 
+@media (max-width: 1000px) {
+ 
+    .encabezado {
+        padding: 0 5%;
+    }
+ 
+    .menu {
+        gap: 25px;
+    }
+ 
+    .inicio {
+        gap: 6%;
+        padding: 40px 5%;
+    }
+ 
+    .contenido-inicio {
+        width: 50%;
+    }
+ 
+    .imagen-inicio {
+        width: 40%;
+    }
+}
+ 
+/* RESPONSIVE PARA CELULARES */
+ 
+@media (max-width: 650px) {
+ 
+    body {
+        padding: 15px 6px;
+    }
+ 
+    html {
+        scroll-padding-top: 140px;
+    }
+ 
+    .encabezado {
+        flex-direction: column;
+        height: auto;
+        padding: 0 10px 18px;
+        gap: 18px;
+    }
+ 
+    .logo {
+        width: 85px;
+        height: 90px;
+        font-size: 19px;
+        align-self: center;
+        margin-top: -8px;
+    }
+ 
+    .menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+ 
+    .menu a {
+        font-size: 12px;
+    }
+ 
+    .inicio {
+        flex-direction: column;
+        padding: 45px 20px;
+        gap: 35px;
+        min-height: auto;
+    }
+ 
+    .contenido-inicio {
+        width: 100%;
+    }
+ 
+    .contenido-inicio h1 {
+        font-size: 38px;
+        margin-bottom: 25px;
+    }
+ 
+    .contenido-inicio p {
+        font-size: 19px;
+        margin-bottom: 30px;
+    }
+ 
+    .imagen-inicio {
+        width: 75%;
+        max-width: 280px;
+    }
+ 
+    .boton {
+        font-size: 22px;
+    }
+}
+
+/* =================================
+   SECCIÓN MI PERFIL
+================================= */
+
+.perfil {
+    background-color: #FFF6EA;
+
+    margin-top: 35px;
+
+    min-height: calc(100svh - 140px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 6%;
+    padding: 50px 10%;
+}
+
+/* IMAGEN DE LA MUÑECA */
+
+.perfil-imagen {
+    width: 38%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.perfil-imagen img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* CONTENIDO DE TEXTO */
+
+.perfil-contenido {
+    width: 58%;
+}
+
+.presentacion h2 {
+    color: #951914;
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+/* LÍNEA ROSADA */
+
+.linea-rosa {
+    width: 100%;
+    height: 3px;
+    background-color: #E92E85;
+    margin-bottom: 15px;
+}
+
+/* PÁRRAFOS */
+
+.presentacion p {
+    color: #111111;
+    font-size: clamp(14px, 1.2vw, 17px);
+    line-height: 1.4;
+    margin-bottom: 22px;
+}
+
+/* HERRAMIENTAS */
+
+.herramientas {
+    margin-top: 35px;
+}
+
+.herramientas h2 {
+    color: #951914;
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+/* LÍNEA DE HERRAMIENTAS */
+
+.linea-herramientas {
+    width: 65%;
+    height: 3px;
+    background-color: #E92E85;
+    margin-bottom: 18px;
+}
+
+/* IMÁGENES DE LOS PROGRAMAS */
+
+.herramientas-imagenes {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.herramientas-imagenes img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+/* =================================
+   RESPONSIVE PARA TABLETS
+================================= */
+
+@media (max-width: 1000px) {
+
+    .perfil {
+        padding: 45px 5%;
+        gap: 4%;
+    }
+
+    .perfil-imagen {
+        width: 35%;
+    }
+
+    .perfil-contenido {
+        width: 61%;
+    }
+
+    .herramientas-imagenes {
+        gap: 18px;
+    }
+
+}
+
+/* =================================
+   RESPONSIVE PARA CELULARES
+================================= */
+
+@media (max-width: 650px) {
+
+    .perfil {
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .perfil-imagen {
+        width: 80%;
+        max-width: 300px;
+    }
+
+    .perfil-contenido {
+        width: 100%;
+    }
+
+    .presentacion h2,
+    .herramientas h2 {
+        font-size: 30px;
+    }
+
+    .presentacion p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .herramientas {
+        margin-top: 30px;
+    }
+
+    .herramientas-imagenes {
+        justify-content: flex-start;
+        gap: 20px;
+    }
+
+    .herramientas-imagenes img {
+        width: 55px;
+        height: 55px;
+    }
+
+}
+
+/* SECCIÓN PROYECTOS */
+.proyectos {
+    background-color: #FFF6EA;
+    margin-top: 35px;
+    min-height: calc(100svh - 140px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    padding: 50px 8%;
+}
+
+/* CADA PROYECTO */
+.proyecto {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* IMÁGENES */
+.proyecto img {
+    width: 100%;
+    max-width: 190px;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+.proyecto img:hover {
+    transform: scale(1.05);
+}
+
+/* BOTONES ROJOS */
+.boton-proyecto {
+    background-color: #951914;
+    color: #FFF6EA;
+    text-decoration: none;
+    font-size: 21px;
+    padding: 5px 12px;
+    border-radius: 25px;
+    text-align: center;
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+}
+
+/* EFECTO DEL BOTÓN */
+.boton-proyecto:hover {
+    background-color: #BB3D46;
+}
+
+/* ADAPTACIÓN A CELULARES */
+@media (max-width: 650px) {
+    .proyectos {
+        flex-direction: column;
+        gap: 35px;
+        padding: 40px 20px;
+    }
+
+    .proyecto {
+        width: 80%;
+    }
+
+    .proyecto img {
+        max-width: 160px;
+    }
+
+    .boton-proyecto {
+        font-size: 18px;
+    }
+}
+
+/* TERCERA SECCIÓN: PROYECTOS */
+
+.proyectos {
+    background-color: #FFF6EA;
+    margin-top: 35px;
+    min-height: calc(100vh - 140px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 7%;
+    gap: 35px;
+}
+
+/* MUÑECA */
+
+.proyectos-muneca {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.proyectos-muneca img {
+    width: 100%;
+    max-width: 370px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* CONTENEDOR DE LAS CARPETAS */
+
+.proyectos-galeria {
+    width: 65%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+/* CADA PROYECTO */
+
+.proyecto {
+    width: 33.33%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* IMÁGENES DE LAS CARPETAS */
+
+.proyecto img {
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* BOTONES ROJOS */
+
+.boton-proyecto {
+    background-color: #951914;
+    color: #FFF6EA;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 5px 10px;
+    border-radius: 25px;
+    text-align: center;
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+}
+
+.boton-proyecto:hover {
+    background-color: #BB3D46;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+
+    .proyectos {
+        flex-direction: column;
+        padding: 35px 20px;
+    }
+
+    .proyectos-muneca {
+        width: 70%;
+    }
+
+    .proyectos-muneca img {
+        max-width: 280px;
+    }
+
+    .proyectos-galeria {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .proyecto {
+        width: 40%;
+    }
+
+    .proyecto img {
+        max-width: 150px;
+    }
+
+    .boton-proyecto {
+        font-size: 16px;
+    }
+}
+
+
+/* =================================
+   PÁGINA DISEÑO EDITORIAL
+================================= */
+
+.pagina-editorial {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #FFF6EA;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+/* FRANJA SUPERIOR */
+
+.barra-editorial {
+    height: 45px;
+    margin: 0;
+    background-color: #BB3D46;
+    position: relative;
+    flex-shrink: 0;
+}
+
+/* TÍTULO SOBRE LA FRANJA */
+
+.etiqueta-editorial {
+    position: absolute;
+    top: 45px;
+    left: 4%;
+    background-color: #BB3D46;
+    color: #FFF6EA;
+    padding: 10px 20px;
+    border-radius: 0 0 10px 10px;
+    font-size: 22px;
+    z-index: 2;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+.contenido-editorial {
+    width: min(900px, 88%);
+    margin: 55px auto 45px;
+    display: grid;
+    grid-template-columns: 3fr 1.05fr;
+    gap: 35px;
+    align-items: center;
+    flex: 1;
+}
+
+/* IMAGEN PRINCIPAL */
+
+.imagen-editorial img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* INFORMACIÓN DEL PROYECTO */
+
+.informacion-editorial h1 {
+    color: #D65B83;
+    font-size: 24px;
+    font-weight: normal;
+    margin-top: 18px;
+    margin-bottom: 15px;
+}
+
+.informacion-editorial p {
+    color: #222;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* HERRAMIENTAS */
+
+.informacion-editorial h2 {
+    color: #D65B83;
+    font-size: 21px;
+    font-weight: normal;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+/* LÍNEAS ROSADAS */
+
+.linea-editorial {
+    width: 100%;
+    height: 2px;
+    background-color: #D65B83;
+    margin-bottom: 18px;
+}
+
+/* LOGO DE CANVA */
+
+.icono-canva {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* FRANJA INFERIOR */
+
+.pie-editorial {
+    height: 55px;
+    background-color: #BB3D46;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 700px) {
+
+    .contenido-editorial {
+        grid-template-columns: 1fr;
+        width: 88%;
+        margin-top: 65px;
+        gap: 25px;
+    }
+
+    .imagen-editorial img {
+        width: 100%;
+    }
+
+    .informacion-editorial {
+        width: 100%;
+    }
+
+    .informacion-editorial p {
+        font-size: 14px;
+    }
+
+    .etiqueta-editorial {
+        font-size: 18px;
+    }
+}
+/* =================================
+   SEGUNDA PIEZA - REVISTA LEGADO
+================================= */
+
+.contenido-revista {
+    width: 88%;
+    max-width: 1100px;
+    margin: 65px auto 45px;
+    display: grid;
+    grid-template-columns: 1fr 1.1fr 1.4fr;
+    gap: 45px;
+    align-items: center;
+    flex: 1;
+}
+
+/* TEXTO */
+
+.informacion-revista h1 {
+    color: #D65B83;
+    font-size: 23px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.informacion-revista p {
+    color: #222;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.informacion-revista h2 {
+    color: #D65B83;
+    font-size: 21px;
+    font-weight: normal;
+    margin-top: 10px;
+    margin-bottom: 12px;
+}
+
+/* PORTADA */
+
+.portada-revista img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+/* PÁGINAS INTERIORES */
+
+.interior-revista img {
+    width: 100%;
+    max-width: 390px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+/* LOGO INDESIGN */
+
+.icono-herramienta {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 700px) {
+
+    .contenido-revista {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin: 110px auto 65px;
+    }
+
+    .portada-revista img,
+    .interior-revista img {
+        max-width: 100%;
+    }
+
+}
+/* SEPARADOR ENTRE PROYECTOS */
+
+.separador-editorial {
+    width: 100%;
+    height: 12px;
+    background-color: #BB3D46;
+    margin: 55px 0;
+}
+
+.separador-editorial {
+    display: block;
+    width: 100%;
+    height: 12px;
+    background: #BB3D46;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    clear: both;
+}
+
+
+/* =================================
+   PÁGINA DE ILUSTRACIÓN
+================================= */
+
+.contenido-ilustracion {
+    width: 82%;
+    max-width: 900px;
+    margin: 65px auto 65px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+    flex: 1;
+}
+
+/* IMAGEN */
+
+.imagen-ilustracion img {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+/* INFORMACIÓN */
+
+.informacion-ilustracion h1 {
+    color: #75D5D3;
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.informacion-ilustracion p {
+    color: #222;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.informacion-ilustracion h2 {
+    color: #75D5D3;
+    font-size: 21px;
+    font-weight: normal;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.linea-ilustracion {
+    width: 100%;
+    height: 2px;
+    background-color: #D65B83;
+    margin-bottom: 15px;
+}
+
+/* LOGO DE ILLUSTRATOR */
+
+.icono-ilustracion {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+/* CELULARES */
+
+@media (max-width: 700px) {
+    .contenido-ilustracion {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-top: 65px;
+    }
+
+    .imagen-ilustracion img {
+        max-width: 100%;
+    }
+}
+
+
+/* ==========================================
+   SEGUNDO PROYECTO DE ILUSTRACIÓN: INARU
+========================================== */
+
+/* FRANJA SEPARADORA */
+
+.separador-ilustracion {
+    width: 100%;
+    height: 12px;
+    background-color: #BB3D46;
+    margin: 50px 0;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.contenido-inaru {
+    width: 82%;
+    max-width: 900px;
+    margin: 65px auto 65px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+/* INFORMACIÓN */
+
+.informacion-inaru {
+    width: 100%;
+}
+
+.informacion-inaru h1 {
+    color: #75D5D3;
+    font-size: 23px;
+    font-weight: normal;
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.informacion-inaru p {
+    color: #222;
+    font-size: 13px;
+    line-height: 1.55;
+    margin: 0 0 22px;
+}
+
+.informacion-inaru h2 {
+    color: #75D5D3;
+    font-size: 21px;
+    font-weight: normal;
+    margin: 20px 0 12px;
+}
+
+/* LÍNEAS ROSADAS */
+
+.linea-inaru {
+    width: 100%;
+    height: 3px;
+    background-color: #D65B83;
+    margin-bottom: 15px;
+}
+
+/* IMAGEN PRINCIPAL */
+
+.imagen-inaru {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagen-inaru img {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    display: block;
+}
+
+/* LOGO DE HERRAMIENTA */
+
+.icono-inaru {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 700px) {
+
+    .contenido-inaru {
+        grid-template-columns: 1fr;
+        width: 85%;
+        gap: 30px;
+        margin-top: 45px;
+    }
+
+    .imagen-inaru img {
+        max-width: 100%;
+    }
+
+}
+
+
+
+/* =================================
+   PÁGINA DE FOTOGRAFÍA
+================================= */
+
+.contenido-fotografia {
+    width: 88%;
+    max-width: 1050px;
+    margin: 55px auto;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr 0.85fr 0.85fr;
+    gap: 35px;
+    align-items: center;
+    flex: 1;
+}
+
+/* TEXTO INTRODUCTORIO */
+
+.texto-fotografia h1 {
+    color: #DCA9D9;
+    font-size: 23px;
+    font-weight: normal;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.texto-fotografia p {
+    color: #222;
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.linea-fotografia {
+    width: 100%;
+    height: 3px;
+    background-color: #D65B83;
+    margin-bottom: 17px;
+}
+
+/* GRUPOS DE FOTOGRAFÍAS */
+
+.grupo-fotografias {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.grupo-fotografias h2 {
+    color: #D65B83;
+    font-size: 22px;
+    font-weight: normal;
+    margin: 0;
+}
+
+/* MARCOS ROSADOS */
+
+.marco-fotografias {
+    width: 100%;
+    max-width: 145px;
+    padding: 13px;
+    background-color: #DCA9E8;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-sizing: border-box;
+}
+
+.marco-fotografias img {
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 750px) {
+
+    .contenido-fotografia {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .texto-fotografia {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .contenido-fotografia {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =================================
+   SECCIÓN DE CONTACTO
+================================= */
+
+.contacto {
+    min-height: 430px;
+    padding: 85px 9%;
+    margin-top: 55px;
+    background-color: #FFF6EA;
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    align-items: center;
+    gap: 70px;
+    box-sizing: border-box;
+    border-top: 12px solid #BB3D46;
+}
+
+/* TEXTO IZQUIERDO */
+
+.texto-contacto h1 {
+    color: #951914;
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.texto-contacto p {
+    color: #222;
+    font-size: 18px;
+    line-height: 1.3;
+    max-width: 390px;
+}
+
+/* FORMULARIO ROJO */
+
+.formulario-contacto {
+    background-color: #BB3D46;
+    border-radius: 30px;
+    padding: 22px 20px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+/* DISTRIBUCIÓN DE CAMPOS */
+
+.campos-contacto {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.columna-campos,
+.columna-descripcion {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario-contacto label {
+    color: #FFF6EA;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.columna-campos input {
+    width: 100%;
+    height: 27px;
+    border: none;
+    border-radius: 20px;
+    background-color: #FFF6EA;
+    padding: 5px 12px;
+    margin-bottom: 18px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.columna-descripcion textarea {
+    width: 100%;
+    height: 160px;
+    border: none;
+    border-radius: 15px;
+    background-color: #FFF6EA;
+    padding: 12px;
+    resize: vertical;
+    box-sizing: border-box;
+    outline: none;
+}
+
+/* BOTÓN ENVIAR */
+
+.boton-enviar {
+    background-color: #951914;
+    color: #FFF6EA;
+    border: none;
+    border-radius: 12px;
+    padding: 6px 18px;
+    font-size: 21px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.boton-enviar:hover {
+    background-color: #74120F;
+}
+
+/* MENSAJE DE CONFIRMACIÓN */
+
+.mensaje-formulario {
+    color: #FFF6EA;
+    font-size: 13px;
+    text-align: center;
+    margin: 8px 0 0;
+}
+
+/* PIE DE PÁGINA */
+
+.pie-contacto {
+    background-color: #BB3D46;
+    min-height: 145px;
+    padding: 22px 7%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+    border-top: 12px solid #BB3D46;
+}
+
+
+/* REDES SOCIALES */
+
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+.redes-sociales img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+}
+
+/* TEXTOS DEL PIE */
+
+.datos-pie {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #FFF6EA;
+    font-size: 14px;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 750px) {
+
+    .contacto {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 45px 8%;
+    }
+
+    .texto-contacto h1 {
+        font-size: 30px;
+    }
+
+    .campos-contacto {
+        grid-template-columns: 1fr;
+    }
+
+    .columna-descripcion textarea {
+        height: 130px;
+    }
+
+    .datos-pie {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+
+}

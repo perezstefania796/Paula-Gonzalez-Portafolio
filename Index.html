@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+    <title>Paula Gonzalez | Portafolio</title>
+ 
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="shortcut icon" href="IMAGENES/ICONO.ico" type="image/x-icon">
+</head>
+ 
+<body>
+ 
+    <!-- MENÚ DE NAVEGACIÓN -->
+<header class="encabezado">
+ 
+        <a href="#inicio" class="logo">
+            Paula<br>Gonzalez
+</a>
+ 
+        <nav class="menu">
+<a href="#inicio" class="activo">INICIO</a>
+<a href="#perfil">MI PERFIL</a>
+<a href="#proyectos">PROYECTOS</a>
+<a href="#contacto">CONTACTO</a>
+</nav>
+ 
+    </header>
+ 
+    <main>
+ 
+        <!-- SECCIÓN INICIO -->
+<section id="inicio" class="inicio">
+ 
+            <div class="contenido-inicio">
+ 
+                <h1>¡Bienvenidos a<br>mi mundo!</h1>
+ 
+                <p>
+                    Un espacio donde las ideas se
+                    transforman en colores, formas
+                    y experiencias
+</p>
+ 
+                <a href="#perfil" class="boton">
+                    Empecemos a explorar
+</a>
+ 
+            </div>
+ 
+            <div class="imagen-inicio">
+<img src="IMAGENES/Arcoiris 2.png" alt="Ilustración de Paula Gonzalez">
+</div>
+ 
+        </section>
+ 
+        <!-- PRÓXIMAS SECCIONES -->
+ 
+       <!-- SECCIÓN MI PERFIL -->
+
+<section id="perfil" class="perfil">
+
+    <!-- IMAGEN DE LA MUÑECA -->
+    <div class="perfil-imagen">
+        <img src="IMAGENES/Yo.png" alt="Mi ilustración personal">
+    </div>
+
+    <!-- INFORMACIÓN PERSONAL -->
+    <div class="perfil-contenido">
+
+        <div class="presentacion">
+
+            <h2>¡Hola!</h2>
+
+            <div class="linea-rosa"></div>
+
+            <p>
+                Mi nombre es <strong>Paula Gonzalez</strong>,
+                estudiante de sexto semestre de Diseño Gráfico
+                en la Universidad Los Libertadores.
+            </p>
+
+            <p>
+                Me considero una persona curiosa y observadora:
+                de esas que encuentran inspiración en los pequeños
+                detalles que muchas veces pasan desapercibidos.
+            </p>
+
+            <p>
+                Me apasionan la fotografía, la ilustración y la
+                creación de piezas gráficas, porque encuentro
+                en el diseño una forma de transformar ideas,
+                emociones y experiencias en algo visual.
+                Disfruto explorar, experimentar y aprender
+                cosas nuevas, incluso cuando eso significa
+                salir un poco de mi zona de confort.
+            </p>
+
+        </div>
+
+        <!-- HERRAMIENTAS -->
+        <div class="herramientas">
+
+            <h2>Herramientas</h2>
+
+            <div class="linea-herramientas"></div>
+
+            <div class="herramientas-imagenes">
+
+                <img src="IMAGENES/Capcut.png"
+                     alt="CapCut">
+
+                <img src="IMAGENES/Canva.png"
+                     alt="Canva">
+
+                <img src="IMAGENES/illustrator.png"
+                     alt="Adobe Illustrator">
+
+                <img src="IMAGENES/ibis paint.png"
+                     alt="Adobe InDesign">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+ 
+        
+<!-- TERCERA SECCIÓN: PROYECTOS -->
+<section id="proyectos" class="proyectos">
+
+    <!-- ILUSTRACIÓN PERSONAL -->
+    <div class="proyectos-muneca">
+        <img src="IMAGENES/Magia.png" alt="Ilustración personal">
+    </div>
+
+    <!-- CONTENEDOR DE CARPETAS -->
+    <div class="proyectos-galeria">
+
+        <!-- DISEÑO EDITORIAL -->
+        <div class="proyecto">
+            <img src="IMAGENES/Editorial.png" alt="Diseño editorial">
+
+            <a href="editorial.html" class="boton-proyecto">
+                Diseño Editorial
+            </a>
+        </div>
+
+       <!-- ILUSTRACIÓN -->
+<div class="proyecto">
+    <img src="IMAGENES/Ilustración.png" alt="Ilustración">
+
+    <a href="ilustracion.html" class="boton-proyecto">
+        Ilustración
+    </a>
+</div>
+
+        <!-- FOTOGRAFÍA -->
+        <div class="proyecto">
+            <img src="IMAGENES/Fotografia.png" alt="Fotografía">
+
+           <a href="fotografia.html" class="boton-proyecto">
+    Fotografía
+</a>
+        </div>
+
+    </div>
+
+</section>
+
+ 
+       
+<!-- SECCIÓN DE CONTACTO -->
+<section id="contacto" class="contacto">
+
+    <!-- TEXTO DE PRESENTACIÓN -->
+    <div class="texto-contacto">
+
+        <h1>¿Creamos algo juntos?</h1>
+
+        <p>
+            Estoy abierta a nuevas ideas, proyectos y
+            colaboraciones. Me encanta transformar
+            propuestas en piezas gráficas creativas y
+            aportar mi visión a cada proyecto. Será un
+            gusto hacer realidad tus ideas.
+        </p>
+
+    </div>
+
+    <!-- FORMULARIO -->
+    <form class="formulario-contacto" id="formularioContacto">
+
+        <div class="campos-contacto">
+
+            <div class="columna-campos">
+
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="servicio">Servicio</label>
+                <input type="text" id="servicio" name="servicio" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+            </div>
+
+            <div class="columna-descripcion">
+
+                <label for="descripcion">Descripción del proyecto</label>
+                <textarea id="descripcion" name="descripcion" required></textarea>
+
+            </div>
+
+        </div>
+
+        <button type="submit" class="boton-enviar">
+            Enviar
+        </button>
+
+        <p id="mensajeFormulario" class="mensaje-formulario"></p>
+
+    </form>
+
+</section>
+
+
+<!-- PIE DE PÁGINA -->
+<footer class="pie-contacto">
+
+    <div class="redes-sociales">
+
+        <a href="#" aria-label="Pinterest">
+            <img src="IMAGENES/Pinterest.png" alt="Pinterest">
+        </a>
+
+        <a href="#" aria-label="Instagram">
+            <img src="IMAGENES/Instagram.png" alt="Instagram">
+        </a>
+
+        <a href="#" aria-label="LinkedIn">
+            <img src="IMAGENES/linkendin.png" alt="LinkedIn">
+        </a>
+
+        <a href="#" aria-label="Facebook">
+            <img src="IMAGENES/Facebook.png" alt="Facebook">
+        </a>
+
+    </div>
+
+    <div class="datos-pie">
+        <span>Paula Gonzalez © 2026</span>
+        <span>Portafolio</span>
+        <span>Diseñadora gráfica</span>
+        <span>Derechos Reservados</span>
+    </div>
+
+</footer>
+
+ 
+    </main>
+ 
+    <script src="script.js"></script>
+ 
+</body>
+</html>
